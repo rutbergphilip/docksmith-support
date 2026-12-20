@@ -1,16 +1,21 @@
-# Docksmith support
+# Dockshape support
 
-Use [Issues](https://github.com/rutbergphilip/docksmith-support/issues) for help, bug reports and feature requests for the free Docksmith 1.0 beta.
+[Download the free public beta](https://docksmith-mac.vercel.app/) · [Ask a question or report a bug](https://github.com/rutbergphilip/dockshape-support/issues/new/choose) · [Report a security issue privately](https://github.com/rutbergphilip/dockshape-support/security/advisories/new)
 
-Include your macOS version, Mac processor, Docksmith version, the steps you took and what you expected. Redact personal information. Never post profiles, backups, private file paths or sensitive screenshots here.
+Dockshape runs on Apple silicon and Intel Macs with macOS 14 or later. Open the downloaded DMG, drag Dockshape to Applications, eject the disk image and launch the app from Applications. The app is signed and notarized by Apple. Updates download automatically by default and install on normal quit. Change this in What’s New.
 
-## Getting updates
+**Coming from Docksmith?** Choose Custom bar → Native in Docksmith, disable Open at Login and quit it first. Install Dockshape separately. It starts with your Mac’s current Dock and fresh settings. Docksmith profiles and backups stay where they are.
 
-[Download the latest signed beta](https://docksmith-mac.vercel.app/). Beta 1 users need to replace their app manually once. Starting in beta 2, open the Docksmith menu bar panel for What’s New, automatic update preferences, manual checks and feedback. By default, updates download in the background and install when you quit.
+## Get your Dock back
 
-## Common questions
+- **Just trying it out?** Save a profile first. Companion adds a second bar while keeping Apple’s Dock visible.
+- **Leave Replace mode:** Select Native. Quitting normally also restores the original auto-hide and reveal delay, but Replace can resume at next launch.
+- **After a crash:** Reopen Dockshape and press Control–Option–Command–D. If the app is unavailable, see the [manual recovery steps](https://docksmith-mac.vercel.app/#restore).
+- **Undo an applied layout:** In Profiles, load a previous backup as a draft, review it and apply. Applied edits persist after quitting or uninstalling.
+- **Uninstall:** Choose Dockshape → Prepare for Uninstall. Wait for the app to quit before moving it to Trash.
 
-- **Install:** Unzip the download, move Docksmith to Applications and open it. Requires macOS 14 or newer.
-- **Restore a layout:** Open Profiles, load a backup as a draft, review it and apply. The Dock restarts briefly. Quitting or removing Docksmith does not undo changes already applied.
-- **Permissions:** Editing your Dock does not require Screen Recording or Accessibility. Enable them only if you want window previews or window positioning. You can revoke them in System Settings → Privacy & Security.
-- **Privacy:** Docksmith stores profiles and backups locally. This public issue tracker is hosted by GitHub. For security-sensitive problems use the private security reporting link under Security.
+Basic editing needs no special permissions. You can revoke optional Screen Recording and Accessibility access in System Settings → Privacy & Security.
+
+## Share feedback
+
+GitHub issues are public. Include the app build, macOS version, processor, Dock mode, steps and expected result. Remove personal paths, profiles, backups and private screenshots. For private feedback without a GitHub account, use Help → Private feedback in the app. [Privacy policy](https://docksmith-mac.vercel.app/privacy.html)
